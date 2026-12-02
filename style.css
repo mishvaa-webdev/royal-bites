@@ -1,0 +1,154 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #fffaf3;
+  color: #29221e;
+}
+
+header {
+  background: #211b18;
+  color: white;
+  padding: 22px 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin-left: 18px;
+}
+
+.hero {
+  min-height: 480px;
+  display: flex;
+  align-items: center;
+  padding: 70px 10%;
+  color: white;
+  background:
+    linear-gradient(90deg, #211b18e8, #211b1860),
+    url("https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=1400")
+    center/cover;
+}
+
+.hero h1 {
+  font-size: clamp(38px, 6vw, 65px);
+  margin: 20px 0;
+}
+
+.hero-content > p:not(.tag) {
+  margin-bottom: 25px;
+}
+
+.tag {
+  color: #bd792f;
+  font-weight: bold;
+  letter-spacing: 3px;
+  margin-bottom: 15px;
+}
+
+.btn {
+  display: inline-block;
+  background: #bd792f;
+  color: white;
+  padding: 14px 25px;
+  text-decoration: none;
+  border-radius: 5px;
+  margin-top: 20px;
+}
+
+#menu, #contact, .about {
+  padding: 75px 8%;
+  text-align: center;
+}
+
+#menu h2, .about h2, #contact h2 {
+  font-size: 35px;
+}
+
+.menu-items {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+  margin-top: 35px;
+}
+
+.food {
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 5px 20px #00000012;
+  padding-bottom: 20px;
+}
+
+.food img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+}
+
+.food h3 {
+  margin: 15px;
+}
+
+.food p {
+  color: #bd792f;
+  font-weight: bold;
+}
+
+.about {
+  background: #f2e7d9;
+}
+
+.about > p:last-child {
+  margin-top: 20px;
+}
+
+#contact p {
+  margin-top: 15px;
+}
+
+footer {
+  background: #211b18;
+  color: white;
+  text-align: center;
+  padding: 25px;
+}
+
+@media(max-width: 700px) {
+  header {
+    flex-direction: column;
+  }
+
+  nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+  }
+
+  nav a {
+    margin: 0;
+  }
+
+  .menu-items {
+    grid-template-columns: 1fr;
+  }
+
+  .hero {
+    min-height: 400px;
+  }
+}
